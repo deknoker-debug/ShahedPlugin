@@ -1,0 +1,9 @@
+name: ShahedPlugin
+version: 1.0.0
+main: com.example.shahed.ShahedPlugin
+api-version: '1.21'
+commands:
+  shahed:
+    description: Запустить шахед на игрока
+    usage: /shahed <ник>
+    
